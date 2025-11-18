@@ -9,7 +9,7 @@ import retrofit2.Retrofit
 val contentType = "application/json".toMediaType()
 val json = Json { ignoreUnknownKeys = true }
 val retrofit = Retrofit.Builder()
-    .baseUrl("http://192.168.0.19:8000/")
+    .baseUrl("http://테스트서버IP쓰세요:8000/")
     .addConverterFactory(json.asConverterFactory(contentType))
     .build()
 
